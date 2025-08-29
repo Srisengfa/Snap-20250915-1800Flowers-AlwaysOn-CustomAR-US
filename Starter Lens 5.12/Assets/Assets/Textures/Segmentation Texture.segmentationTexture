@@ -1,0 +1,6 @@
+- !<SegmentationTexture/9ef03e54-11b4-49c8-ab6f-11b3ac585969>
+  PackagePath: ""
+  SegmentationType: Body
+  InvertMask: true
+  Feathering: 0.500000
+  RefineEdge: true

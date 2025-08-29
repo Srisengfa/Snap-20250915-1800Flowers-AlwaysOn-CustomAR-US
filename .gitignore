@@ -1,0 +1,26 @@
+#  Lens Studio auto-generated folders (safe to delete)
+**/Cache/**
+**/PluginsUserPreferences/**
+**/Support/**
+**/BackUp/**
+**/Workspaces/**
+# User/editor-specific config
+**/.vscode/**
+**/.idea/
+**/jsconfig.json
+**/*.lock
+# OS-generated clutter
+**/.DS_Store
+**/Thumbs.db
+# Lens Studio temp/backup files
+**/*.lsproj.bak
+**/*.lsproj~
+**/*.autosave
+**/*.tmp
+**/*.temp
+**/*.bak
+**/*.log
+# Dev environments (optional tooling)
+**/node_modules/
+**/venv/
+**/.env
